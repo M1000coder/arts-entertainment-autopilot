@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Event listing drafting",
+    "role": "Prepares event listing drafting for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Ticket sales reports",
+    "role": "Prepares ticket sales reports for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Rehearsal scheduling",
+    "role": "Prepares rehearsal scheduling for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Social content drafting",
+    "role": "Prepares social content drafting for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Grant application first drafts",
+    "role": "Prepares grant application first drafts for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Merch stock alerts",
+    "role": "Prepares merch stock alerts for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Audience survey summaries",
+    "role": "Prepares audience survey summaries for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Contract template prefill",
+    "role": "Prepares contract template prefill for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 3,
+    "gate": "Qualified human decides and signs off."
+  },
+  {
+    "name": "Tour logistics checklists",
+    "role": "Prepares tour logistics checklists for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Press release drafting",
+    "role": "Prepares press release drafting for artists, venues and producers, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  }
+]
